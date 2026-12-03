@@ -17,9 +17,4 @@ public class FindPairOfSum {
         }
     }
 
-    static void usingStream(int[] numbersArray){
-        
-    }
-
-
 }

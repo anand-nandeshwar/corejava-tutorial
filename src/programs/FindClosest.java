@@ -1,4 +1,4 @@
-package test;
+package programs;
 
 import java.util.*;
 
@@ -20,22 +20,23 @@ public class FindClosest {
 
         int [] movieDurations = {90, 85, 75, 60, 120, 150, 125};
         int flightDuration = 250;
-        boolean isFound = false;
 
         TreeSet<Integer> set = new TreeSet<>();
         Map<Integer, List<Integer>> map = new HashMap<>();
 
         for(int i=0; i< movieDurations.length; i++){
-            for (int j=1+1; j< movieDurations.length; j++) {
+            for (int j=i+1; j< movieDurations.length; j++) {
+                List<Integer> movieTime = new ArrayList<>();
                 int total = movieDurations[i] + movieDurations[j];
                 if (total <= (flightDuration - 30)) {
                     set.add(total);
-                    map.put(total, new ArrayList<>());
-
+                    movieTime.add(i);
+                    movieTime.add(j);
+                    map.put(total, movieTime);
                 }
             }
         }
-        int closet = set.ceiling(flightDuration);
-        map.get(closet);
+        int closet = set.floor(flightDuration);
+        System.out.println(map.get(closet));
     }
 }

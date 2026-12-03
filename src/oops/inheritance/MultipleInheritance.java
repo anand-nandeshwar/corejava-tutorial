@@ -28,7 +28,7 @@ public class MultipleInheritance implements IParent1, IParent2 {
     }
 
     public static void main(String[] args) {
-        IParent1 parent1 = new MultipleInheritance();
+        MultipleInheritance parent1 = new MultipleInheritance();
         parent1.show();
         parent1.add(10,20);
         parent1.sub(20,10);
