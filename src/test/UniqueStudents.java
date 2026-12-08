@@ -1,5 +1,7 @@
 package test;
 
+import SampleModels.Student;
+
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
@@ -19,7 +21,27 @@ public class UniqueStudents {
         unique.forEach(s -> {
             System.out.println(s.getStudentId());
         });
+
+        getUniqueStudents(studentList).forEach(s -> {
+            System.out.println("List: "+s.getStudentId());
+        });
     }
+
+    static List<Student> getUniqueStudents(List<Student> studentList){
+        List<Student> uniqueStudents = new ArrayList<>();
+        for (Student student : studentList) {
+            boolean alreadyPresent = uniqueStudents.stream().anyMatch(existing ->
+                    existing.getStudentId() == student.getStudentId()
+                            && java.util.Objects.equals(existing.getName(), student.getName()));
+            if (!alreadyPresent) {
+                uniqueStudents.add(student);
+            }
+        }
+        return uniqueStudents;
+    }
+
+
+
 
     static long getCount(List<Student> studentList, int studentId){
         return studentList.stream().filter(student -> student.getStudentId() == studentId).count() ;

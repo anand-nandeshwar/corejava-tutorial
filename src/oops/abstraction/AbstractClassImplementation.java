@@ -19,7 +19,7 @@ public class AbstractClassImplementation extends AbstractClass{
     }
 
     public static void main(String[] args) {
-        AbstractClass abstractClass = new AbstractClassImplementation(10);
+        AbstractClass abstractClass = new AbstractClassImplementation();
         abstractClass.display();
     }
 }

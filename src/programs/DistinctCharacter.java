@@ -15,6 +15,7 @@ public class DistinctCharacter {
             }
         }
         System.out.println("Avoid Duplicated :"+unique);
+        distinct(str);
     }
 
     static boolean isDuplicate (char ch, String str){

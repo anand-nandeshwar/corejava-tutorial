@@ -44,9 +44,9 @@ public class TreeSetExample {
 
     static TreeSet<String> stringTreeSet() {
         TreeSet<String> names = new TreeSet<>();
-        names.add("Anand");
         names.add("Joy");
         names.add("Deep");
+        names.add("Anand");
         names.add("Iman");
         names.add("Bob");
         return names;

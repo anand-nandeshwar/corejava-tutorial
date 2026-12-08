@@ -6,21 +6,26 @@ import java.util.Map;
 /**
  * Find count of each character of string using stream API
  */
-public class CharacterCount {
+public class CharacterCount implements AutoCloseable {
 
     public static void main(String[] args) {
         String str = "HelLO World".toLowerCase().strip().trim();
         char[] chArray = str.toCharArray();
+        withCollection(chArray, str);
+        System.out.println("Without Collection...");
+        withoutCollection(chArray);
+    }
+
+    private static void withCollection(char[] chArray, String str) {
         Map<Character, Long> charCount = new HashMap<>();
 
         for(char ch: chArray){
             if(!Character.isWhitespace(ch))
                 charCount.put(ch, count(ch, str));
         }
-        System.out.println("count:"+ charCount);
-        System.out.println("Without Collection...");
-        withoutCollection(chArray);
+        System.out.println("With collection count:"+ charCount);
     }
+
     static long count (char ch, String str){
         return str.chars().filter(c ->  c == ch).count();
     }
@@ -40,5 +45,10 @@ public class CharacterCount {
                 System.out.println("Char=" + ch + " Count:" + count);
             }
         }
+    }
+
+    @Override
+    public void close() throws Exception {
+        System.out.println("Closing resources...");
     }
 }

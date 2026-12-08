@@ -1,4 +1,4 @@
-package test;
+package SampleModels;
 
 import java.util.Objects;
 
@@ -37,9 +37,9 @@ public class Student {
         this.dob = dob;
     }
 
-    Student(String name, String dob, int studentId){
+    public Student(String name, String dob, int studentId){
         this.name= name;
-        this.dob = name;
+        this.dob = dob;
         this.studentId = studentId;
     }
 
@@ -54,9 +54,6 @@ public class Student {
         if (obj == null || getClass() != obj.getClass()) return false;
 
         Student student = (Student) obj;
-        if (this.studentId == student.getStudentId())
-            return true;
-
-        return super.equals(obj);
+        return this.studentId == student.getStudentId();
     }
 }

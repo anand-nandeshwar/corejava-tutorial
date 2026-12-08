@@ -1,8 +1,8 @@
 package oops.inheritance;
 
 /**
- * If you extend more than one parent class compiler will prompt the error because of multiple oops.inheritance not supported.
- * Multiple oops.inheritance can be achieved using interfaces
+ * If you extend more than one parent class compiler will prompt the error because of multiple inheritance not supported.
+ * Multiple inheritance can be achieved using interfaces
  * Rule:
  * 1. If both the interfaces contains the same abstract method then compiler will force to override the method,
  *    and implementation class method will be executed further.
