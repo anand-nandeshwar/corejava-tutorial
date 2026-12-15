@@ -1,4 +1,4 @@
-package programs;
+package programs.strings;
 
 import java.util.ArrayList;
 import java.util.LinkedHashMap;

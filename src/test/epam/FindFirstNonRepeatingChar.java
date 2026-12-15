@@ -1,5 +1,8 @@
 package test.epam;
 
+import java.util.Arrays;
+import java.util.Collections;
+
 public class FindFirstNonRepeatingChar {
 
     public static void main(String[] args) {
@@ -40,6 +43,10 @@ public class FindFirstNonRepeatingChar {
         return str.chars().filter(c ->  c == ch).count() > 1;
     }
 
+
+    static boolean isDuplicateInteger (int[] numArray, int num) {
+        return Arrays.stream(numArray).filter(n -> n == num).count() > 1;
+    }
 
     static char findFirstNonRepeatingCharUsingStreams2(String input) {
         for (char c : input.toCharArray()) {

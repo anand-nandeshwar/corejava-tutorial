@@ -1,4 +1,4 @@
-package programs;
+package programs.strings;
 
 public class FirstNonDuplicate {
 

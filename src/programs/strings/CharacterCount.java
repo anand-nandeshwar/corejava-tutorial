@@ -1,4 +1,4 @@
-package programs;
+package programs.strings;
 
 import java.util.HashMap;
 import java.util.Map;

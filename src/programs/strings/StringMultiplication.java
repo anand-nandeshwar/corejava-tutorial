@@ -1,4 +1,4 @@
-package programs;
+package programs.strings;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;

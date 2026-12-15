@@ -3,6 +3,10 @@ package test.epam;
 import java.util.Arrays;
 import java.util.stream.IntStream;
 
+
+/**
+ * Merges two sorted arrays into a single sorted array.
+ */
 public class MergeAndSortArray {
 
 
@@ -18,13 +22,7 @@ public class MergeAndSortArray {
         }
     }
 
-    /**
-     * Merges two sorted arrays into a single sorted array.
-     *
-     * @param arr1 The first sorted array.
-     * @param arr2 The second sorted array.
-     * @return A new array containing all elements from arr1 and arr2, sorted in ascending order.
-     */
+
     public static int[] mergeAndSortArrays(int[] arr1, int[] arr2) {
         int[] mergedArray = new int[arr1.length + arr2.length];
         int i = 0, j = 0, k = 0;

@@ -1,4 +1,4 @@
-package programs;
+package programs.numbers;
 
 import java.util.*;
 
