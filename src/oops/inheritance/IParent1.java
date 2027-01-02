@@ -4,7 +4,7 @@ public interface IParent1 {
 
     void show();
 
-    default void add(int a, int b) {
+    static void add(int a, int b) {
         System.out.println("Parent 1 add method called. Result:"+(a+b));
     }
 

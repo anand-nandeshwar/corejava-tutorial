@@ -6,13 +6,23 @@ package oops.inheritance;
  */
 public class InheritanceSubclass extends ParentClass1 implements IParent1{
 
-    @Override
-    public void show() {
+
+    public void show1() {
         System.out.println("Subclass show method..");
     }
 
+
+    static void add(int a, int b) {
+        System.out.println("Subclass add method called. Result:"+(a+b));
+    }
+
+    public void mul(int a, int b) {
+        System.out.println("Subclass mul method called. Result:"+(a*b));
+    }
+
     public static void main(String[] args) {
-        InheritanceSubclass obj = new InheritanceSubclass();
+        ParentClass1 obj = new ParentClass1();
         obj.show();
+        obj.mul(10, 20);
     }
 }

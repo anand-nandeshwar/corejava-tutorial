@@ -7,8 +7,19 @@ public class SwitchCase {
         double b =20;
         double result = a +b;
         switch ("add"){
-            case "add": result = a+b;
+            case "add":
+                result = a + b;
+                System.out.println("Addition => "+result);
+                break;
+            case "sub":
+                result = a - b;
+                System.out.println("Subtraction => "+result);
+                break;
+            case "mul":
+                result = a * b;
+                System.out.println("Multiplication => "+result);
             default:
+                System.out.println("Invalid operation");
         }
     }
 }
